@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "450944285234",
+    "project_id": "easy-shop-46bb4",
+    "storage_bucket": "easy-shop-46bb4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:450944285234:android:ed982aebc14960392a9a2b",
+        "android_client_info": {
+          "package_name": "com.example.easyshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTH_LLBdWn2BrqclH_IdekqwOCtKXcYgo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
